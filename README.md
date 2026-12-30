@@ -39,3 +39,7 @@ Counts work (`2cw`, `3dd`). There are no macros, search, named registers or ex c
 ## Development
 
 `pnpm test` needs the Hermes source with its dependencies in `~/.hermes/hermes-agent` (or `$HERMES_REPO`) and a Chromium. `pnpm check` lints and checks formatting.
+
+## License
+
+[MIT](LICENSE)

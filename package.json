@@ -1,5 +1,6 @@
 {
   "name": "hermes-desktop-vim-mode",
+  "license": "MIT",
   "private": true,
   "type": "module",
   "scripts": {
