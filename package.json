@@ -1,0 +1,9 @@
+{
+  "name": "hermes-desktop-vim-mode",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node test/run.mjs",
+    "check": "node test/check.mjs"
+  }
+}
